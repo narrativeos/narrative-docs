@@ -50,6 +50,7 @@ source_of_truth: narrative-docs
 - [analysis-engine](analysis-engine/README.md): 引擎集合架构（当前基线六引擎）与 CT 扫描式诊断流程（含单文 Full MRI Walkthrough）
 - [insight-engine](insight-engine/README.md): 洞察引擎架构与可解释输出生成
 - [operator-nlp](operator-nlp/README.md): NLP Operator 协议优先架构 + NSP 叙事协议标准 ✅ 已实现 (2026-06)
+- [studio-sidecar](studio-sidecar/README.md): NarrativeStudio → LangFixer 文档级指标 sidecar 契约草案（含 [metrics.v1.json](studio-sidecar/metrics.v1.json)）🚧 草案 (2026-11)
 - [insight-engine](insight-engine/README.md): 证据驱动 AI 分析师架构
 - [atlas](atlas/README.md): Atlas 相关能力与边界
 - [visual-os](visual-os/README.md): 语言驾驶舱与可视化操作系统架构
