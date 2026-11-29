@@ -1,4 +1,8 @@
 # NarrativeOS
+<!-- repo-class:start -->
+> Repo class: B (public snapshot, read-only for outsiders). Measured 2026-11-29: public face is 1 commit(s) behind HEAD (last commit 2026-06-24). Nothing published shows current behaviour until the next push; do not judge behaviour from any published HEAD.
+> Policy: jiulu-knowledge / Strategy / repo-split-convention.md | Public: https://github.com/narrativeos/narrative-docs
+<!-- repo-class:end -->
 
 ## 仓库定位
 
