@@ -29,6 +29,7 @@ sections:
       - architecture/visual-os/README.md
       - architecture/operator-nlp/README.md
       - architecture/operator-nlp/narrative-schema.md
+      - architecture/studio-sidecar/README.md
   - id: adr
     title_zh: 架构决策记录
     title_en: Architecture Decision Records
@@ -53,6 +54,7 @@ sections:
     entry: product/README.md
     children:
       - product/products/editor-plugin.md
+      - product/products/narrative-structure.md
       - product/products/narrative-studio.md
       - product/vision/README.md
       - product/roadmap/README.md
@@ -64,6 +66,7 @@ sections:
       - product/modules/corpus-observatory.md
       - product/modules/library.md
       - product/modules/style-genome.md
+      - product/modules/writing-analysis-features.md
       - product/modules/proofreading-competitive-benchmark.md
       - product/workflows/proofreading-competitive-benchmark-runbook.md
       - product/workflows/proofreading-competitive-benchmark-checklist.md
